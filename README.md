@@ -4,7 +4,7 @@ Free, open-source event registration with QR code tickets, automatic emails, and
 
 One copy of this app runs **one event**. You host your own copy for free on Cloudflare, and you can reuse it for your next event.
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/YOUR_USERNAME/event-registration)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/EgianCeazar/event-registration)
 
 | Registration form | QR ticket | Check-in scanner |
 |---|---|---|
